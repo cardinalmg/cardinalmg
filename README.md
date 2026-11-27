@@ -1,2 +1,2 @@
-## hi
+Bad self taught programmer
 
